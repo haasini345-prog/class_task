@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <script>
+        function internalJS() {
+            alert("This is Internal JavaScript");
+        }
+    </script>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <input type="number" id="num1" placeholder="First Number"><br><br>
+    <input type="number" id="num2" placeholder="Second Number"><br><br>
+    <button onclick="calculate('+')">+</button>
+    <button onclick="calculate('-')">-</button>
+    <button onclick="calculate('*')">*</button>
+    <button onclick="calculate('/')">/</button>
+    <h2 id="result"></h2>
+    <button onclick="alert('This is Inline JavaScript')">Inline JS</button>
+    <button onclick="internalJS()">Internal JS</button>
+    <script src="script.js"></script>
+</body>
+</html>

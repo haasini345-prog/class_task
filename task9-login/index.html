@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            background-color: lightgray;
+        }
+        .login-box {
+            width: 300px;
+            margin: auto;
+            padding: 30px;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        #registerPopup {
+            display: none;
+            position: fixed;
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: white;
+            padding: 30px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h1>Login</h1>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <br>
+        <button onclick="login()">Login</button>
+        <button onclick="openRegister()">Register</button>
+    </div>
+
+    <div id="registerPopup">
+        <h2>Register</h2>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <br>
+        <button onclick="register()">Register</button>
+        <button onclick="closeRegister()">Close</button>
+    </div>
+
+    <script>
+        function login() {
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            if (username == "" || password == "") {
+                alert("Please enter username and password.");
+            } else {
+                alert("Login successful!");
+            }
+        }
+
+        function openRegister() {
+            document.getElementById("registerPopup").style.display = "block";
+        }
+
+        function closeRegister() {
+            document.getElementById("registerPopup").style.display = "none";
+        }
+
+        function register() {
+            alert("Registration successful!");
+            closeRegister();
+        }
+    </script>
+</body>
+</html>
